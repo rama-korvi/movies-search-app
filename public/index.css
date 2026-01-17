@@ -1,0 +1,53 @@
+.root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.searchComponent {
+    display: flex;
+    margin: 5px;
+    padding: 5px;
+    gap: 5px;
+}
+
+.responseComp {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 700px;
+}
+
+/* Table layout */
+table {
+    width: 100%;
+    border-collapse: collapse; /* removes double borders */
+    font-family: Arial, sans-serif;
+}
+
+/* Table header */
+thead {
+    background-color: #f4f6f8;
+}
+
+th {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-weight: 600;
+}
+
+/* Table body cells */
+td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Zebra striping */
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Hover effect */
+tbody tr:hover {
+    background-color: #eef3ff;
+}

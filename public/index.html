@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Movies Search</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+
+<body>
+  <div class="root">
+    <form id="searchForm">
+      <input
+        type="text"
+        id="searchText"
+        placeholder="Search movie..."
+      />
+      <button id="searchBtn" type="submit">Search</button>
+    </form>
+
+    <table border="1" cellspacing="0" cellpadding="6">
+      <thead>
+        <tr>
+          <th data-sort="title">Title</th>
+          <th data-sort="year">overview</th>
+          <th>Genres</th>
+          <th>Production House</th>
+        </tr>
+      </thead>
+      <tbody class="tableBody"></tbody>
+    </table>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
